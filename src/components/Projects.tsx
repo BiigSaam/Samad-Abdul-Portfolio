@@ -17,6 +17,13 @@ const projectList: Project[] = [
     tags: ["Odoo", "SEO", "Responsive Design"]
   },
   {
+    name: "DocSnitch Immo",
+    image: "/images/docsnitch-immo.png",
+    link: "https://docsnitch.netlify.app/fr",
+    description: "Outil qui transforme les brochures et grilles de prix de promoteurs en proposition d’investissement : chaque donnée est vérifiée dans sa source, et les doutes sont validés par l’agent.",
+    tags: ["Next.js", "TypeScript", "PostgreSQL"]
+  },
+  {
     name: "Machine Learning MNIST",
     image: "/images/mnist.png",
     link: "https://mnist-web-three.vercel.app/",
