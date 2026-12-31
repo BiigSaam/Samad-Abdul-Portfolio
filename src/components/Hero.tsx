@@ -8,7 +8,7 @@ const Hero = () => {
         <span className={styles.emoji} role="img" aria-label="salut">👋</span>
       </h1>
       <p className={styles.subtitle}>
-        React – Node.js – TypeScript – UI moderne
+        React – Node.js – TypeScript · Outils sur mesure, automatisations et sites pour les PME
       </p>
       <a href="#projects" className={styles.cta}>
         Voir mes projets

@@ -2,7 +2,7 @@ import styles from './Experience.module.css'
 
 const experiences = [
   {
-    role: "Développeur Full Stack - Alternance",
+    role: "Développeur Full Stack - CDI (après un an d’alternance)",
     company: "Declaraid",
     date: "Sept 2025 – Aujourd’hui",
     location: "Paris, France",

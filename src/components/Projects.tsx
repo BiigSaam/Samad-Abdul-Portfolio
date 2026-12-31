@@ -10,6 +10,13 @@ type Project = {
 
 const projectList: Project[] = [
   {
+    name: "Bienvenue Real Estate",
+    image: "/images/bienvenue-realestate.png",
+    link: "https://www.bienvenue-realestate.com/fr",
+    description: "Site web informatif pour une agence immobilière située à Dubaï.",
+    tags: ["Odoo", "SEO", "Responsive Design"]
+  },
+  {
     name: "Machine Learning MNIST",
     image: "/images/mnist.png",
     link: "https://mnist-web-three.vercel.app/",
@@ -24,13 +31,6 @@ const projectList: Project[] = [
     tags: ["Next.js", "IA Générative", "Animations"]
   },
   {
-    name: "Bienvenue Real Estate",
-    image: "/images/bienvenue-realestate.png",
-    link: "https://www.bienvenue-realestate.com/fr",
-    description: "Site web  à titre informative pour une agence immobilière situé à Dubaï.",
-    tags: ["Odoo", "SEO", "Responsive Design"]
-  },
-  {
     name: "Anime Database",
     image: "/images/anime_database.png",
     link: "https://anime-database-application.netlify.app/",
@@ -43,13 +43,6 @@ const projectList: Project[] = [
     link: "https://biigsaam.github.io/Pokedex-From-Pokemon/",
     description: "Pokedex interactif utilisant l'API de Pokémon pour afficher des informations sur les Pokémon.",
     tags: ["JavaScript", "API Pokémon", "CSS Animations"]
-  },
-  {
-    name: "Portfolio 2023",
-    image: "/images/portfolio.png",
-    link: "https://samad-abdul.infinityfreeapp.com/",
-    description: "Mon portfolio fictif, présentant mes projets et compétences en développement web.",
-    tags: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"]
   }
 ]
 
