@@ -24,6 +24,13 @@ const projectList: Project[] = [
     tags: ["Next.js", "TypeScript", "PostgreSQL"]
   },
   {
+    name: "Croustibelle",
+    image: "/images/croustibelle.png",
+    link: "/croustibelle/index.html",
+    description: "Cas fictif de démonstration : quand un salarié de restaurant s’absente, l’automatisation contacte les collègues disponibles par e-mail et met le planning à jour dès la première réponse.",
+    tags: ["Make", "Google Sheets", "Automatisation"]
+  },
+  {
     name: "Machine Learning MNIST",
     image: "/images/mnist.png",
     link: "https://mnist-web-three.vercel.app/",
