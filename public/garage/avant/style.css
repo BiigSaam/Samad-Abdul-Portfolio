@@ -1,0 +1,18 @@
+/* Ancien site : défauts volontaires (largeur fixe, texte minuscule, faible contraste) */
+body { margin: 0; background: #9fb4c9; font-family: Verdana, Arial, sans-serif; font-size: 11px; color: #555; }
+#page { width: 960px; margin: 0 auto; background: #fff; border: 1px solid #333; }
+#bandeau { height: 130px; background: linear-gradient(#00174d, #4d79c7); text-align: center; color: #ff0; }
+#bandeau h1 { margin: 0; padding-top: 26px; font: italic bold 42px "Times New Roman", serif; text-shadow: 3px 3px 2px #000; }
+#bandeau p { margin: 6px 0; color: #fff; font: italic 14px "Times New Roman", serif; }
+#menu { background: #c00; text-align: center; padding: 5px 0; }
+#menu a { color: #fff; font-weight: bold; font-size: 10px; text-decoration: none; padding: 0 7px; border-right: 1px solid #fff; }
+table { border-collapse: collapse; }
+td { vertical-align: top; }
+.gauche { width: 190px; background: #dfe7f1; padding: 8px; }
+.centre { width: 540px; padding: 10px 14px; }
+.droite { width: 180px; background: #ffc; padding: 8px; }
+h2 { background: #4d79c7; color: #fff; font-size: 12px; padding: 3px 6px; margin: 0 0 8px; }
+.accueil { color: #c00; font: bold 20px "Times New Roman", serif; text-align: center; }
+.pale { color: #a5a5a5; font-size: 10px; }
+.fictif { background: #fff; color: #000; font-size: 12px; padding: 5px; text-align: center; }
+#pied { background: #00174d; color: #7f93bd; text-align: center; padding: 8px; font-size: 9px; }

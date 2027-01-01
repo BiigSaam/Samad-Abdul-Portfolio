@@ -31,6 +31,13 @@ const projectList: Project[] = [
     tags: ["Make", "Google Sheets", "Automatisation"]
   },
   {
+    name: "Garage Tournevire",
+    image: "/images/garage-tournevire.webp",
+    link: "/garage/index.html",
+    description: "Cas fictif de démonstration : refonte du site d’un garage de quartier, avec comparaison avant/après. Le client coche ses travaux, et le prix et l’heure de retour s’affichent aussitôt.",
+    tags: ["Astro", "UX/UI", "Écoconception"]
+  },
+  {
     name: "Machine Learning MNIST",
     image: "/images/mnist.png",
     link: "https://mnist-web-three.vercel.app/",
