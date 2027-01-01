@@ -11,7 +11,7 @@ const hardSkills = [
   },
   {
     title: "DevOps / Outils",
-    items: ["Git", "Docker", "AWS", "GitHub", "API", "Vite", "Figma", "Visual Studio Code", "Canva"],
+    items: ["Git", "Docker", "AWS", "GitHub", "API", "Vite", "Figma", "Visual Studio Code", "Canva", "Make"],
   },
   {
     title: "Méthodologies / Tests",
@@ -19,7 +19,7 @@ const hardSkills = [
   },
   {
     title: "Autres",
-    items: ["Kotlin", "React Native", "C/C++", "WordPress", "SEO", "UX Design", "Performance Web"],
+    items: ["Kotlin", "React Native", "C/C++", "WordPress", "SEO", "UX Design", "Performance Web", "Automatisation"],
   }
 ];
 const softSkills = [

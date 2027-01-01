@@ -48,7 +48,7 @@ const projectList: Project[] = [
     name: "Laylow Green Pill",
     image: "/images/green_pill_laylow.png",
     link: "https://laylow-creative-album.netlify.app/",
-    description: "Site créatif inspiré de l’univers de Laylow, combinant animations, son et UI immersive pour son prochain album.",
+    description: "Projet personnel, non officiel : site créatif inspiré de l’univers de Laylow, combinant animations, son et UI immersive.",
     tags: ["Next.js", "IA Générative", "Animations"]
   },
   {
